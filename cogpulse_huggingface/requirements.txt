@@ -1,0 +1,15 @@
+streamlit>=1.38
+streamlit-autorefresh>=1.0
+groq>=0.13
+spacy==3.7.5
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+nltk>=3.9
+scikit-learn>=1.5
+numpy>=1.26
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+xgboost>=2.0
+shap>=0.44
+plotly>=5.18
+kagglehub>=0.2
+pandas>=2.0
